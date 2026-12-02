@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Alfandi Panca Saputra</h1>
+<h1 align="center">Hi 👋, I'm Alfandi Panca Saputra (Alfan)</h1>
 <h3 align="center">Informatics Engineering Student • Full-Stack Web Developer & AI Enthusiast</h3>
 
 <p align="center">
@@ -49,9 +49,13 @@
 
 ---
 
-### 📊 GitHub Activity
+### 🤝 Connect with me
 
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Fantra7&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fantra7&layout=compact&theme=tokyonight&hide_border=true" />
+<p>
+  <a href="https://www.linkedin.com/in/alfandi-panca-saputra-802893397?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/fan.traaa?evlk=MXR0NDQ2YW85ZDRlcw==" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-%40fan.traaa-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
 </p>
