@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Alfandi Panca Saputra (Alfan)</h1>
+<h1 align="center">Hi 👋, I'm Alfandi Panca Saputra</h1>
 <h3 align="center">Informatics Engineering Student • Full-Stack Web Developer & AI Enthusiast</h3>
 
 <p align="center">
